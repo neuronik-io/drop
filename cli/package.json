@@ -1,0 +1,14 @@
+{
+  "name": "@neuronik/drop-upload",
+  "version": "0.2.1",
+  "description": "Upload a local image (or the clipboard) to drop and print a shareable URL — the local helper for drop.neuronik.io.",
+  "bin": { "drop-upload": "drop-upload.mjs" },
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "license": "MIT",
+  "homepage": "https://drop.neuronik.io",
+  "repository": { "type": "git", "url": "git+https://github.com/neuronik-io/drop.git", "directory": "cli" },
+  "bugs": { "url": "https://github.com/neuronik-io/drop/issues" },
+  "keywords": ["drop", "mcp", "upload", "image", "screenshot", "cli", "neuronik"],
+  "files": ["drop-upload.mjs", "README.md"]
+}
